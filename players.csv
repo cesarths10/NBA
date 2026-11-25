@@ -74,7 +74,7 @@ Toumani Camara,SF,26,Portland Trail Blazers,3,/player/Toumani-Camara/Summary/108
 Clint Capela,PF,32,Houston Rockets,12,/player/Clint-Capela/Summary/28284,28284
 Dylan Cardwell,PF,24,Sacramento Kings,1,/player/Dylan-Cardwell/Summary/139114,139114
 Branden Carlson,PF,27,Portland Trail Blazers,2,/player/Branden-Carlson/Summary/106474,106474
-Cameron Carr,G,21,Los Angeles Lakers,0,/player/Cameron-Carr/Summary/196892,196892
+Cameron Carr,G,22,Los Angeles Lakers,0,/player/Cameron-Carr/Summary/196892,196892
 Bub Carrington,G,21,Washington Wizards,2,/player/Bub-Carrington/Summary/186450,186450
 Devin Carter,G,24,Boston Celtics,2,/player/Devin-Carter/Summary/162039,162039
 Jevon Carter,PG,31,Orlando Magic,8,/player/Jevon-Carter/Summary/80283,80283
@@ -123,7 +123,7 @@ Malik Dia,F,23,New Orleans Pelicans,0,/player/Malik-Dia/Summary/170134,170134
 Moussa Diabate,PF,24,Charlotte Hornets,4,/player/Moussa-Diabate/Summary/126848,126848
 Alpha Diallo,SF,29,Denver Nuggets,0,/player/Alpha-Diallo/Summary/85800,85800
 Mohamed Diawara,PF,21,New York Knicks,1,/player/Mohamed-Diawara/Summary/162802,162802
-Gradey Dick,GF,22,Los Angeles Clippers,3,/player/Gradey-Dick/Summary/151289,151289
+Gradey Dick,GF,23,Los Angeles Clippers,3,/player/Gradey-Dick/Summary/151289,151289
 Ousmane Dieng,SG,23,Milwaukee Bucks,4,/player/Ousmane-Dieng/Summary/148828,148828
 Khalifa Diop,FC,24,Cleveland Cavaliers,0,/player/Khalifa-Diop/Summary/128505,128505
 Josh Dix,SG,23,Oklahoma City Thunder,0,/player/Josh-Dix/Summary/192040,192040
@@ -200,7 +200,7 @@ Sam Hauser,SF,28,Boston Celtics,5,/player/Sam-Hauser/Summary/90834,90834
 Jordan Hawkins,G,24,Chicago Bulls,3,/player/Jordan-Hawkins/Summary/151351,151351
 Jaxson Hayes,PF,26,Utah Jazz,7,/player/Jaxson-Hayes/Summary/122662,122662
 Scoot Henderson,G,22,Portland Trail Blazers,3,/player/Scoot-Henderson/Summary/151559,151559
-Taylor Hendricks,F,22,Memphis Grizzlies,3,/player/Taylor-Hendricks/Summary/149561,149561
+Taylor Hendricks,F,23,Memphis Grizzlies,3,/player/Taylor-Hendricks/Summary/149561,149561
 Tyler Herro,SG,26,Milwaukee Bucks,7,/player/Tyler-Herro/Summary/104388,104388
 Mario Hezonja,SG,31,Cleveland Cavaliers,5,/player/Mario-Hezonja/Summary/24763,24763
 Buddy Hield,G,33,Chicago Bulls,10,/player/Buddy-Hield/Summary/42415,42415
@@ -232,7 +232,7 @@ Bronny James,G,22,Los Angeles Lakers,2,/player/Bronny-James/Summary/117543,11754
 LeBron James,F,41,Philadelphia Sixers,23,/player/LeBron-James/Summary/250,250
 Sion James,PG,23,Charlotte Hornets,1,/player/Sion-James/Summary/135591,135591
 "Jaime Jaquez, Jr.",GF,25,Milwaukee Bucks,3,/player/Jaime-Jaquez-Jr/Summary/103926,103926
-Joshua Jefferson,C,22,Brooklyn Nets,0,/player/Joshua-Jefferson/Summary/151416,151416
+Joshua Jefferson,C,23,Brooklyn Nets,0,/player/Joshua-Jefferson/Summary/151416,151416
 Daniss Jenkins,G,25,Detroit Pistons,2,/player/Daniss-Jenkins/Summary/151862,151862
 Ty Jerome,PG,29,Memphis Grizzlies,7,/player/Ty-Jerome/Summary/85677,85677
 Isaiah Joe,SG,27,Detroit Pistons,6,/player/Isaiah-Joe/Summary/132164,132164
@@ -315,7 +315,7 @@ De'Anthony Melton,SG,28,Golden State Warriors,8,/player/DeAnthony-Melton/Summary
 Sam Merrill,G,30,Cleveland Cavaliers,6,/player/Sam-Merrill/Summary/109478,109478
 Khris Middleton,SF,35,Washington Wizards,14,/player/Khris-Middleton/Summary/4294,4294
 Baba Miller,C,22,Los Angeles Clippers,0,/player/Baba-Miller/Summary/165593,165593
-Brandon Miller,F,23,Charlotte Hornets,3,/player/Brandon-Miller/Summary/151234,151234
+Brandon Miller,F,24,Charlotte Hornets,3,/player/Brandon-Miller/Summary/151234,151234
 Jordan Miller,G,26,Los Angeles Clippers,3,/player/Jordan-Miller/Summary/139875,139875
 Leonard Miller,F,22,Chicago Bulls,3,/player/Leonard-Miller/Summary/150556,150556
 Josh Minott,F,23,Brooklyn Nets,4,/player/Josh-Minott/Summary/175934,175934
@@ -328,7 +328,7 @@ Evan Mobley,PF,25,Cleveland Cavaliers,5,/player/Evan-Mobley/Summary/117327,11732
 Jonathan Mogbo,F,25,Sacramento Kings,2,/player/Jonathan-Mogbo/Summary/135126,135126
 Malik Monk,SG,28,Sacramento Kings,9,/player/Malik-Monk/Summary/52554,52554
 Moses Moody,SG,24,Golden State Warriors,5,/player/Moses-Moody/Summary/132632,132632
-Alex Morales,G,28,Orlando Magic,1,/player/Alex-Morales/Summary/152047,152047
+Alex Morales,G,29,Orlando Magic,1,/player/Alex-Morales/Summary/152047,152047
 Ja Morant,G,27,Portland Trail Blazers,7,/player/Ja-Morant/Summary/121815,121815
 Trey Murphy III,G,26,New Orleans Pelicans,5,/player/Trey-Murphy-III/Summary/139788,139788
 Dejounte Murray,SG,30,New Orleans Pelicans,10,/player/Dejounte-Murray/Summary/73136,73136
@@ -366,7 +366,7 @@ Sean Pedulla,G,24,Sacramento Kings,1,/player/Sean-Pedulla/Summary/170140,170140
 Noah Penda,F,21,Orlando Magic,1,/player/Noah-Penda/Summary/165599,165599
 Darryn Peterson,G,19,Utah Jazz,0,/player/Darryn-Peterson/Summary/196886,196886
 Julian Phillips,F,23,Houston Rockets,3,/player/Julian-Phillips/Summary/162086,162086
-"Labaron Philon, Jr.",G,20,Philadelphia Sixers,0,/player/Labaron-Philon-Jr/Summary/200450,200450
+"Labaron Philon, Jr.",G,21,Philadelphia Sixers,0,/player/Labaron-Philon-Jr/Summary/200450,200450
 Jalen Pickett,F,27,Los Angeles Clippers,3,/player/Jalen-Pickett/Summary/135782,135782
 "Jaron Pierre, Jr.",F,24,New Orleans Pelicans,0,/player/Jaron-Pierre-Jr/Summary/171098,171098
 "Scotty Pippen, Jr.",G,26,Memphis Grizzlies,4,/player/Scotty-Pippen-Jr/Summary/129709,129709
@@ -407,7 +407,6 @@ Will Riley,F,20,Washington Wizards,1,/player/Will-Riley/Summary/216250,216250
 Zaccharie Risacher,F,21,Dallas Mavericks,2,/player/Zaccharie-Risacher/Summary/175806,175806
 Duncan Robinson,F,32,Detroit Pistons,8,/player/Duncan-Robinson/Summary/79772,79772
 Mitchell Robinson,C,28,Boston Celtics,8,/player/Mitchell-Robinson/Summary/88862,88862
-Orlando Robinson,PF,26,Chicago Bulls,4,/player/Orlando-Robinson/Summary/132289,132289
 Ryan Rollins,G,24,Milwaukee Bucks,4,/player/Ryan-Rollins/Summary/169177,169177
 Rayan Rupert,G,22,Philadelphia Sixers,3,/player/Rayan-Rupert/Summary/152400,152400
 Cormac Ryan,SG,28,Milwaukee Bucks,1,/player/Cormac-Ryan/Summary/116243,116243
@@ -481,9 +480,10 @@ Fred VanVleet,G,32,Houston Rockets,10,/player/Fred-VanVleet/Summary/44094,44094
 Jarred Vanderbilt,PF,27,Los Angeles Lakers,8,/player/Jarred-Vanderbilt/Summary/76237,76237
 Devin Vassell,SG,26,San Antonio Spurs,6,/player/Devin-Vassell/Summary/132173,132173
 Henri Veesaar,FC,22,Atlanta Hawks,0,/player/Henri-Veesaar/Summary/147126,147126
+Gabe Vincent,G,30,Sacramento Kings,7,/player/Gabe-Vincent/Summary/80552,80552
 Nikola Vucevic,PF,36,Orlando Magic,15,/player/Nikola-Vucevic/Summary/6925,6925
 Tristan Vukcevic,F,23,Washington Wizards,3,/player/Tristan-Vukcevic/Summary/136227,136227
-Dean Wade,PF,29,Philadelphia Sixers,7,/player/Dean-Wade/Summary/84884,84884
+Dean Wade,PF,30,Philadelphia Sixers,7,/player/Dean-Wade/Summary/84884,84884
 Keaton Wagler,SG,19,Los Angeles Clippers,0,/player/Keaton-Wagler/Summary/242991,242991
 Franz Wagner,SF,25,Orlando Magic,5,/player/Franz-Wagner/Summary/108861,108861
 Moe Wagner,PF,29,Brooklyn Nets,8,/player/Moe-Wagner/Summary/75563,75563
@@ -505,8 +505,8 @@ Cam Whitmore,F,22,Denver Nuggets,3,/player/Cam-Whitmore/Summary/176080,176080
 Aaron Wiggins,F,27,Atlanta Hawks,5,/player/Aaron-Wiggins/Summary/120275,120275
 Andrew Wiggins,F,31,Miami Heat,12,/player/Andrew-Wiggins/Summary/24682,24682
 Amari Williams,PF,24,Boston Celtics,1,/player/Amari-Williams/Summary/139293,139293
-Brandon Williams,PG,26,Golden State Warriors,4,/player/Brandon-Williams/Summary/89002,89002
-Cody Williams,F,21,Minnesota Timberwolves,2,/player/Cody-Williams/Summary/191127,191127
+Brandon Williams,PG,27,Golden State Warriors,4,/player/Brandon-Williams/Summary/89002,89002
+Cody Williams,F,22,Minnesota Timberwolves,2,/player/Cody-Williams/Summary/191127,191127
 Grant Williams,SF,27,Charlotte Hornets,7,/player/Grant-Williams/Summary/89395,89395
 Jalen Williams,G,25,Oklahoma City Thunder,4,/player/Jalen-Williams/Summary/135764,135764
 Jaylin Williams,C,24,Oklahoma City Thunder,4,/player/Jaylin-Williams/Summary/152736,152736
