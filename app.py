@@ -669,7 +669,7 @@ try:
                     "WL": st.column_config.TextColumn("WL", help="Game Outcome (W / L)", width="small"),
                     "Status": st.column_config.TextColumn("Status", width="small"),
                     "Pos": st.column_config.TextColumn("Pos", width="small"),
-                    "MIN": st.column_config.NumberColumn("MIN", format="%.0f", width="small")
+                    "MIN": st.column_config.TextColumn("MIN", width="small")
                 }
                 # Add customized number formatting and tooltip targets for each stat column
                 for s in stat_fields:
